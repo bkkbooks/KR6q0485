@@ -19,11 +19,11 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0485_000-J.yaml, hash: 'sha256:87387f60a1a56abbf908a8ed26966677de32709d214ae8a9cee35d7d93371f6f'}
+  - {seq: 0, filename: KR6q0485_000-J.yaml, hash: 'sha256:f51a83063c5261c9e2d4109c66e9a9bbd0d0384b9cb6d8d8bccd2aa77b6e9d06'}
   - {seq: 1, filename: KR6q0485_001-J.yaml, hash: 'sha256:830a9b0ab34f112dcf912f0cb62181effec7da008bdb13430d07eaebdee229ba'}
   - {seq: 2, filename: KR6q0485_002-J.yaml, hash: 'sha256:fc23f92d34d9055cf535706cbdb4f25d80c24eff11fb9ef8a2dfe5b215c8293b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0485_000-J.markers.yaml, hash: 'sha256:3155a1d94f0e198593603fe09f873f2945318994c9b4fa590c128d778e964553'}
+  - {seq: 0, role: markers, filename: assets/KR6q0485_000-J.markers.yaml, hash: 'sha256:9322bdf0b8f7420fef23b9537c02ce6075ca41cd27a043ad2e938fdcb287aa8d'}
   - {seq: 1, role: markers, filename: assets/KR6q0485_001-J.markers.yaml, hash: 'sha256:c1a1e6dc1796ec549ffecefd25c34be9b8b34e88eec5373f95c7b466fd121d30'}
   - {seq: 2, role: markers, filename: assets/KR6q0485_002-J.markers.yaml, hash: 'sha256:54b6b629950ffcd6425371d821a80e79978ee6d630d73b43b677d978cffa27dd'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0485_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -177,4 +177,4 @@ table_of_contents:
   label: 示門下諸子
   type: mulu
   level: 1
-hash: sha256:d6f44bfe06f18725b0ff5999416b70d86a143ace2d2059d0c21ed80cb13cf9e1
+hash: sha256:cadba94274e59b904eac9898d059fb7983f7fab4364c5c229a5fd4292dac37a7
